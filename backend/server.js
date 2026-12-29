@@ -132,7 +132,7 @@ app.post("/login", async (req, res) => {
   try {
     const { username, password } = req.body;
 
-    const user = await User.findOne({ username });
+    const user = await col1.findOne({ username });
     if (!user) {
       return res.status(401).send(`Invalid credentials. <a href="/">Try again</a>`);
     }
